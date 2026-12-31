@@ -1,9 +1,9 @@
 cask "arroq" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "1edcee5b265cc3e482b3d58802629e18b15c81988738d32ef9639d14ef9c5158",
-         intel: "6c13e79174e8478986ada90e2c647175850a6577c9044ca4ee8a4891075047cd"
+  version "0.1.2"
+  sha256 arm:   "899c044f49f4ca616e87aefbfe0f59e573efc049b4bac9b495df664d1166547c",
+         intel: "22424b8babb2f633f2a43001a80efa142572ba544370f4cab2f17f762efe5087"
 
   url "https://downloads.arroq.dev/v#{version}/Arroq_#{version}_#{arch}.dmg"
   name "Arroq"
